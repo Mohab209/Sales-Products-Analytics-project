@@ -1,4 +1,6 @@
 # Sales & Product Analytics (Power BI)
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square) ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-1F4E79?style=flat-square)
 This project analyses sales and product data to find revenue, profit and order trends.
 This dashboard provides a comprehensive analysis of sales performance across products, cities, and time periods. It blends geospatial, time series, and profitability insights to support strategic decision-making.
 
@@ -45,3 +47,9 @@ This dashboard provides a comprehensive analysis of sales performance across pro
 
 ## Report Preview 
 ![Report](images/dashboard-demo.gif)
+
+---
+
+**Mohab Ahmed** · Junior Data Analyst | Data Analysis Instructor | PL-300
+
+[LinkedIn](https://www.linkedin.com/in/mohabhigazy) · [More projects](https://github.com/Mohab209)
